@@ -1,0 +1,1305 @@
+{
+  "board": "/home/fila/jqdDev_2025/ic_hw/m2ep/rcore-project/out/06-construction/rectified-033/routed/engine-033/drc-033/board.kicad_pcb",
+  "board_sha256": "984656f7566484ffaf2c3d1816fcef1a46928a2d0b3d9a07f85a3dd2a554553c",
+  "command": "rcore board model-alignment",
+  "error_count": 0,
+  "errors": [],
+  "footprints": [
+    {
+      "at": [
+        77.19,
+        5.46
+      ],
+      "findings": [],
+      "footprint": "C_0402_1005Metric",
+      "metrics": {
+        "center_offset_mm": 0.0,
+        "center_offset_ratio": 0.0,
+        "model_size_xy_mm": [
+          1.0,
+          0.5
+        ],
+        "pad_center_inside_ratio": 1.0,
+        "pitch": null,
+        "registration": null
+      },
+      "model_bbox_local": [
+        -0.5,
+        -0.25,
+        0.0,
+        0.5,
+        0.25,
+        0.5
+      ],
+      "model_center_local": [
+        0.0,
+        0.0
+      ],
+      "model_center_world": [
+        77.19,
+        5.46
+      ],
+      "model_count": 1,
+      "models": [
+        {
+          "format": "step",
+          "local_bbox": [
+            -0.5,
+            -0.25,
+            0.0,
+            0.5,
+            0.25,
+            0.5
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "point_count": 85,
+          "raw_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+          "resolved_path": "/tmp/modelroot031b/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+          "rotate_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transformed_local_bbox": [
+            -0.5,
+            -0.25,
+            0.0,
+            0.5,
+            0.25,
+            0.5
+          ],
+          "vertex_point_count": null
+        }
+      ],
+      "pad_bbox_local": [
+        -0.76,
+        -0.31,
+        0.0,
+        0.76,
+        0.31,
+        0.0
+      ],
+      "pad_centroid_local": [
+        0.0,
+        0.0
+      ],
+      "pad_centroid_world": [
+        77.19,
+        5.46
+      ],
+      "pad_count": 2,
+      "ref": "C1",
+      "rotation": 0.0,
+      "status": "PASS"
+    },
+    {
+      "at": [
+        72.69,
+        5.47
+      ],
+      "findings": [],
+      "footprint": "R_0402_1005Metric",
+      "metrics": {
+        "center_offset_mm": 0.0,
+        "center_offset_ratio": 0.0,
+        "model_size_xy_mm": [
+          1.0,
+          0.5
+        ],
+        "pad_center_inside_ratio": 0.0,
+        "pitch": null,
+        "registration": null
+      },
+      "model_bbox_local": [
+        -0.5,
+        -0.25,
+        -2.775557561563e-17,
+        0.5,
+        0.25,
+        0.35
+      ],
+      "model_center_local": [
+        0.0,
+        0.0
+      ],
+      "model_center_world": [
+        72.69,
+        5.47
+      ],
+      "model_count": 1,
+      "models": [
+        {
+          "format": "step",
+          "local_bbox": [
+            -0.5,
+            -0.25,
+            -2.775557561563e-17,
+            0.5,
+            0.25,
+            0.35
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "point_count": 61,
+          "raw_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+          "resolved_path": "/tmp/modelroot031b/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+          "rotate_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transformed_local_bbox": [
+            -0.5,
+            -0.25,
+            -2.775557561563e-17,
+            0.5,
+            0.25,
+            0.35
+          ],
+          "vertex_point_count": null
+        }
+      ],
+      "pad_bbox_local": [
+        -0.78,
+        -0.32,
+        0.0,
+        0.78,
+        0.32,
+        0.0
+      ],
+      "pad_centroid_local": [
+        0.0,
+        0.0
+      ],
+      "pad_centroid_world": [
+        72.69,
+        5.47
+      ],
+      "pad_count": 2,
+      "ref": "R4",
+      "rotation": 0.0,
+      "status": "PASS"
+    },
+    {
+      "at": [
+        91.6,
+        4.6
+      ],
+      "findings": [],
+      "footprint": "MountingHole_3.2mm_M3",
+      "metrics": null,
+      "model_count": 0,
+      "pad_count": 1,
+      "ref": "H2",
+      "rotation": 0.0,
+      "status": "NO_MODEL"
+    },
+    {
+      "at": [
+        74.95,
+        5.47
+      ],
+      "findings": [],
+      "footprint": "R_0402_1005Metric",
+      "metrics": {
+        "center_offset_mm": 0.0,
+        "center_offset_ratio": 0.0,
+        "model_size_xy_mm": [
+          1.0,
+          0.5
+        ],
+        "pad_center_inside_ratio": 0.0,
+        "pitch": null,
+        "registration": null
+      },
+      "model_bbox_local": [
+        -0.5,
+        -0.25,
+        -2.775557561563e-17,
+        0.5,
+        0.25,
+        0.35
+      ],
+      "model_center_local": [
+        0.0,
+        0.0
+      ],
+      "model_center_world": [
+        74.95,
+        5.47
+      ],
+      "model_count": 1,
+      "models": [
+        {
+          "format": "step",
+          "local_bbox": [
+            -0.5,
+            -0.25,
+            -2.775557561563e-17,
+            0.5,
+            0.25,
+            0.35
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "point_count": 61,
+          "raw_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+          "resolved_path": "/tmp/modelroot031b/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+          "rotate_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transformed_local_bbox": [
+            -0.5,
+            -0.25,
+            -2.775557561563e-17,
+            0.5,
+            0.25,
+            0.35
+          ],
+          "vertex_point_count": null
+        }
+      ],
+      "pad_bbox_local": [
+        -0.78,
+        -0.32,
+        0.0,
+        0.78,
+        0.32,
+        0.0
+      ],
+      "pad_centroid_local": [
+        0.0,
+        0.0
+      ],
+      "pad_centroid_world": [
+        74.95,
+        5.47
+      ],
+      "pad_count": 2,
+      "ref": "R5",
+      "rotation": 0.0,
+      "status": "PASS"
+    },
+    {
+      "at": [
+        2.1,
+        4.6
+      ],
+      "findings": [],
+      "footprint": "MountingHole_3.2mm_M3",
+      "metrics": null,
+      "model_count": 0,
+      "pad_count": 1,
+      "ref": "H1",
+      "rotation": 0.0,
+      "status": "NO_MODEL"
+    },
+    {
+      "at": [
+        85.8,
+        6.3
+      ],
+      "findings": [],
+      "footprint": "TestPoint_Pad_D1.5mm",
+      "metrics": null,
+      "model_count": 0,
+      "pad_count": 1,
+      "ref": "TP2",
+      "rotation": 0.0,
+      "status": "NO_MODEL"
+    },
+    {
+      "at": [
+        75.615,
+        17.175
+      ],
+      "findings": [],
+      "footprint": "D_SOD-323",
+      "metrics": {
+        "center_offset_mm": 0.0,
+        "center_offset_ratio": 0.0,
+        "model_size_xy_mm": [
+          2.5,
+          1.25
+        ],
+        "pad_center_inside_ratio": 1.0,
+        "pitch": null,
+        "registration": null
+      },
+      "model_bbox_local": [
+        -1.25,
+        -0.625,
+        -5.551115123126e-17,
+        1.25,
+        0.625,
+        1.11
+      ],
+      "model_center_local": [
+        0.0,
+        0.0
+      ],
+      "model_center_world": [
+        75.615,
+        17.175
+      ],
+      "model_count": 1,
+      "models": [
+        {
+          "format": "step",
+          "local_bbox": [
+            -1.25,
+            -0.625,
+            -5.551115123126e-17,
+            1.25,
+            0.625,
+            1.11
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "point_count": 118,
+          "raw_path": "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step",
+          "resolved_path": "/tmp/modelroot031b/Diode_SMD.3dshapes/D_SOD-323.step",
+          "rotate_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transformed_local_bbox": [
+            -1.25,
+            -0.625,
+            -5.551115123126e-17,
+            1.25,
+            0.625,
+            1.11
+          ],
+          "vertex_point_count": null
+        }
+      ],
+      "pad_bbox_local": [
+        -1.35,
+        -0.225,
+        0.0,
+        1.35,
+        0.225,
+        0.0
+      ],
+      "pad_centroid_local": [
+        0.0,
+        0.0
+      ],
+      "pad_centroid_world": [
+        75.615,
+        17.175
+      ],
+      "pad_count": 2,
+      "ref": "D1",
+      "rotation": 0.0,
+      "status": "PASS"
+    },
+    {
+      "at": [
+        64.8,
+        6.3
+      ],
+      "findings": [],
+      "footprint": "TestPoint_Pad_D1.5mm",
+      "metrics": null,
+      "model_count": 0,
+      "pad_count": 1,
+      "ref": "TP3",
+      "rotation": 0.0,
+      "status": "NO_MODEL"
+    },
+    {
+      "at": [
+        84.69,
+        8.47
+      ],
+      "findings": [],
+      "footprint": "R_0402_1005Metric",
+      "metrics": {
+        "center_offset_mm": 0.0,
+        "center_offset_ratio": 0.0,
+        "model_size_xy_mm": [
+          1.0,
+          0.5
+        ],
+        "pad_center_inside_ratio": 0.0,
+        "pitch": null,
+        "registration": null
+      },
+      "model_bbox_local": [
+        -0.5,
+        -0.25,
+        -2.775557561563e-17,
+        0.5,
+        0.25,
+        0.35
+      ],
+      "model_center_local": [
+        0.0,
+        0.0
+      ],
+      "model_center_world": [
+        84.69,
+        8.47
+      ],
+      "model_count": 1,
+      "models": [
+        {
+          "format": "step",
+          "local_bbox": [
+            -0.5,
+            -0.25,
+            -2.775557561563e-17,
+            0.5,
+            0.25,
+            0.35
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "point_count": 61,
+          "raw_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+          "resolved_path": "/tmp/modelroot031b/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+          "rotate_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transformed_local_bbox": [
+            -0.5,
+            -0.25,
+            -2.775557561563e-17,
+            0.5,
+            0.25,
+            0.35
+          ],
+          "vertex_point_count": null
+        }
+      ],
+      "pad_bbox_local": [
+        -0.78,
+        -0.32,
+        0.0,
+        0.78,
+        0.32,
+        0.0
+      ],
+      "pad_centroid_local": [
+        0.0,
+        0.0
+      ],
+      "pad_centroid_world": [
+        84.69,
+        8.47
+      ],
+      "pad_count": 2,
+      "ref": "R3",
+      "rotation": 0.0,
+      "status": "PASS"
+    },
+    {
+      "at": [
+        82.8,
+        6.3
+      ],
+      "findings": [],
+      "footprint": "TestPoint_Pad_D1.5mm",
+      "metrics": null,
+      "model_count": 0,
+      "pad_count": 1,
+      "ref": "TP1",
+      "rotation": 0.0,
+      "status": "NO_MODEL"
+    },
+    {
+      "at": [
+        70.43,
+        5.47
+      ],
+      "findings": [],
+      "footprint": "R_0402_1005Metric",
+      "metrics": {
+        "center_offset_mm": 0.0,
+        "center_offset_ratio": 0.0,
+        "model_size_xy_mm": [
+          1.0,
+          0.5
+        ],
+        "pad_center_inside_ratio": 0.0,
+        "pitch": null,
+        "registration": null
+      },
+      "model_bbox_local": [
+        -0.5,
+        -0.25,
+        -2.775557561563e-17,
+        0.5,
+        0.25,
+        0.35
+      ],
+      "model_center_local": [
+        0.0,
+        0.0
+      ],
+      "model_center_world": [
+        70.43,
+        5.47
+      ],
+      "model_count": 1,
+      "models": [
+        {
+          "format": "step",
+          "local_bbox": [
+            -0.5,
+            -0.25,
+            -2.775557561563e-17,
+            0.5,
+            0.25,
+            0.35
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "point_count": 61,
+          "raw_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+          "resolved_path": "/tmp/modelroot031b/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+          "rotate_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transformed_local_bbox": [
+            -0.5,
+            -0.25,
+            -2.775557561563e-17,
+            0.5,
+            0.25,
+            0.35
+          ],
+          "vertex_point_count": null
+        }
+      ],
+      "pad_bbox_local": [
+        -0.78,
+        -0.32,
+        0.0,
+        0.78,
+        0.32,
+        0.0
+      ],
+      "pad_centroid_local": [
+        0.0,
+        0.0
+      ],
+      "pad_centroid_world": [
+        70.43,
+        5.47
+      ],
+      "pad_count": 2,
+      "ref": "R1",
+      "rotation": 0.0,
+      "status": "PASS"
+    },
+    {
+      "at": [
+        71.795,
+        17.995
+      ],
+      "findings": [],
+      "footprint": "PinHeader_1x03_P2.54mm_Vertical",
+      "metrics": {
+        "center_offset_mm": 0.0,
+        "center_offset_ratio": 0.0,
+        "model_size_xy_mm": [
+          2.54,
+          7.619999999999999
+        ],
+        "pad_center_inside_ratio": 1.0,
+        "pitch": {
+          "max_pitch_deviation_mm": 0.0,
+          "median_pad_pitch_mm": 2.54,
+          "model_span_mm": 7.619999999999999,
+          "model_span_ratio": 1.4999999999999998,
+          "pad_span_mm": 5.08,
+          "status": "PASS"
+        },
+        "registration": null
+      },
+      "model_bbox_local": [
+        -1.27,
+        -1.27,
+        -3.106666666667,
+        1.27,
+        6.35,
+        8.646666666667
+      ],
+      "model_center_local": [
+        0.0,
+        2.54
+      ],
+      "model_center_world": [
+        71.795,
+        20.535
+      ],
+      "model_count": 1,
+      "models": [
+        {
+          "format": "step",
+          "local_bbox": [
+            -1.27,
+            -6.35,
+            -3.106666666667,
+            1.27,
+            1.27,
+            8.646666666667
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "point_count": 214,
+          "raw_path": "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x03_P2.54mm_Vertical.step",
+          "resolved_path": "/tmp/modelroot031b/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x03_P2.54mm_Vertical.step",
+          "rotate_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transformed_local_bbox": [
+            -1.27,
+            -1.27,
+            -3.106666666667,
+            1.27,
+            6.35,
+            8.646666666667
+          ],
+          "vertex_point_count": null
+        }
+      ],
+      "pad_bbox_local": [
+        -0.85,
+        -0.85,
+        0.0,
+        0.85,
+        5.93,
+        0.0
+      ],
+      "pad_centroid_local": [
+        0.0,
+        2.54
+      ],
+      "pad_centroid_world": [
+        71.795,
+        20.535
+      ],
+      "pad_count": 3,
+      "ref": "J_PERST",
+      "rotation": 0.0,
+      "status": "PASS"
+    },
+    {
+      "at": [
+        78.57,
+        16.67
+      ],
+      "findings": [],
+      "footprint": "R_0402_1005Metric",
+      "metrics": {
+        "center_offset_mm": 0.0,
+        "center_offset_ratio": 0.0,
+        "model_size_xy_mm": [
+          1.0,
+          0.5
+        ],
+        "pad_center_inside_ratio": 0.0,
+        "pitch": null,
+        "registration": null
+      },
+      "model_bbox_local": [
+        -0.5,
+        -0.25,
+        -2.775557561563e-17,
+        0.5,
+        0.25,
+        0.35
+      ],
+      "model_center_local": [
+        0.0,
+        0.0
+      ],
+      "model_center_world": [
+        78.57,
+        16.67
+      ],
+      "model_count": 1,
+      "models": [
+        {
+          "format": "step",
+          "local_bbox": [
+            -0.5,
+            -0.25,
+            -2.775557561563e-17,
+            0.5,
+            0.25,
+            0.35
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "point_count": 61,
+          "raw_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+          "resolved_path": "/tmp/modelroot031b/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+          "rotate_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transformed_local_bbox": [
+            -0.5,
+            -0.25,
+            -2.775557561563e-17,
+            0.5,
+            0.25,
+            0.35
+          ],
+          "vertex_point_count": null
+        }
+      ],
+      "pad_bbox_local": [
+        -0.78,
+        -0.32,
+        0.0,
+        0.78,
+        0.32,
+        0.0
+      ],
+      "pad_centroid_local": [
+        0.0,
+        0.0
+      ],
+      "pad_centroid_world": [
+        78.57,
+        16.67
+      ],
+      "pad_count": 2,
+      "ref": "R6",
+      "rotation": 0.0,
+      "status": "PASS"
+    },
+    {
+      "at": [
+        24.75,
+        7.9
+      ],
+      "findings": [],
+      "footprint": "",
+      "metrics": {
+        "center_offset_mm": 5.747874999999994,
+        "center_offset_ratio": 0.73690705128205,
+        "model_size_xy_mm": [
+          85.12992,
+          15.60000000000001
+        ],
+        "pad_center_inside_ratio": 1.0,
+        "pitch": null,
+        "registration": {
+          "body_centroid_y_mm": 2.7647638865004582,
+          "body_centroid_z_mm": 1.206708550927443,
+          "body_max_y_mm": 7.204000000000001,
+          "body_min_y_mm": -8.396000000000003,
+          "body_min_z_mm": -1.5,
+          "contact_rows": [
+            {
+              "center_y_mm": 4.600066017234999,
+              "mean_z_mm": -8.881784197001252e-16,
+              "point_count": 148,
+              "x_centers_mm": [
+                -10.799999999999997,
+                -10.2,
+                -9.599999999999998,
+                -8.999999999999998,
+                -8.399999999999997,
+                -7.799999999999998,
+                -7.199999999999999,
+                -6.599999999999998,
+                -5.999999999999998,
+                -5.399999999999999,
+                -4.799999999999998,
+                -4.199999999999998,
+                -3.5999999999999983,
+                -2.9999999999999982,
+                -2.3999999999999986,
+                -1.7999999999999985,
+                -1.1999999999999984,
+                -0.5999999999999985,
+                1.592476150946709e-15,
+                0.6000000000000016,
+                1.2000000000000015,
+                1.8000000000000016,
+                2.4000000000000017,
+                3.0000000000000018,
+                3.6000000000000014,
+                4.200000000000002,
+                4.800000000000002,
+                5.400000000000002,
+                6.000000000000002,
+                6.600000000000001,
+                7.200000000000002,
+                7.800000000000001,
+                8.400000000000002,
+                9.000000000000002,
+                9.600000000000003,
+                10.200000000000003,
+                10.8
+              ]
+            },
+            {
+              "center_y_mm": 6.895066017759999,
+              "mean_z_mm": -8.881784197001252e-16,
+              "point_count": 148,
+              "x_centers_mm": [
+                -10.799999999999997,
+                -10.2,
+                -9.599999999999998,
+                -8.999999999999998,
+                -8.399999999999997,
+                -7.799999999999998,
+                -7.199999999999999,
+                -6.599999999999998,
+                -5.999999999999998,
+                -5.399999999999999,
+                -4.799999999999998,
+                -4.199999999999998,
+                -3.5999999999999983,
+                -2.9999999999999982,
+                -2.3999999999999986,
+                -1.799999999999998,
+                -1.1999999999999982,
+                -0.5999999999999981,
+                1.8735013540549517e-15,
+                0.600000000000002,
+                1.2000000000000017,
+                1.8000000000000018,
+                2.4000000000000017,
+                3.0000000000000018,
+                3.6000000000000014,
+                4.200000000000002,
+                4.800000000000002,
+                5.400000000000002,
+                6.000000000000002,
+                6.600000000000001,
+                7.200000000000002,
+                7.800000000000001,
+                8.400000000000002,
+                9.000000000000002,
+                9.600000000000003,
+                10.200000000000003,
+                10.8
+              ]
+            }
+          ],
+          "max_residual_mm": 0.0549339822399979,
+          "mode": "v2-registration",
+          "opening_outward": true,
+          "pad_rows": [
+            {
+              "center_y_mm": 4.599999999999997,
+              "pad_count": 37
+            },
+            {
+              "center_y_mm": 6.949999999999997,
+              "pad_count": 37
+            }
+          ],
+          "pass": true,
+          "rms_residual_mm": 0.03884421940919733,
+          "row_pitch_error_mm": 0.054999999475000116,
+          "row_pitch_model_mm": 2.2950000005249995,
+          "row_pitch_pad_mm": 2.3499999999999996,
+          "seat_z_mm": -8.881784197001252e-16,
+          "thresholds": {
+            "body_min_z_mm": -2.0,
+            "max_residual_mm": 0.08,
+            "rms_residual_mm": 0.05,
+            "row_pitch_error_mm": 0.08,
+            "seat_abs_z_mm": 0.15
+          }
+        }
+      },
+      "model_bbox_local": [
+        -42.56496,
+        -8.396000000000006,
+        -12.12434,
+        42.56496,
+        7.204000000000004,
+        17.27434
+      ],
+      "model_center_local": [
+        0.0,
+        -0.596000000000001
+      ],
+      "model_center_world": [
+        24.75,
+        7.303999999999999
+      ],
+      "model_count": 1,
+      "models": [
+        {
+          "format": "step",
+          "local_bbox": [
+            -42.56496,
+            -14.74434,
+            -15.6,
+            42.56496,
+            14.65434,
+            0.0
+          ],
+          "offset": [
+            0.0,
+            8.396,
+            2.62
+          ],
+          "point_count": 8253,
+          "raw_path": "${KICAD10_3DMODEL_DIR}/TE-2356320-1/c-2356320-1-a-3d.stp",
+          "resolved_path": "/tmp/modelroot031b/TE-2356320-1/c-2356320-1-a-3d.stp",
+          "rotate_deg": [
+            -90.0,
+            0.0,
+            180.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transformed_local_bbox": [
+            -42.56496,
+            -8.396000000000006,
+            -12.12434,
+            42.56496,
+            7.204000000000004,
+            17.27434
+          ],
+          "vertex_point_count": 2698
+        }
+      ],
+      "pad_bbox_local": [
+        -12.16,
+        -6.8,
+        0.0,
+        12.16,
+        7.6000000000000005,
+        0.0
+      ],
+      "pad_centroid_local": [
+        8.881784197001253e-17,
+        5.151874999999993
+      ],
+      "pad_centroid_world": [
+        24.75,
+        13.051874999999994
+      ],
+      "pad_count": 80,
+      "ref": "J_SLIMSAS",
+      "rotation": 0.0,
+      "status": "PASS"
+    },
+    {
+      "at": [
+        61.05,
+        6.7
+      ],
+      "findings": [],
+      "footprint": "SOT-23-5",
+      "metrics": {
+        "center_offset_mm": 0.2274999999999999,
+        "center_offset_ratio": 0.16249999999999995,
+        "model_size_xy_mm": [
+          2.8,
+          2.9
+        ],
+        "pad_center_inside_ratio": 1.0,
+        "pitch": null,
+        "registration": null
+      },
+      "model_bbox_local": [
+        -1.4,
+        -1.45,
+        0.0,
+        1.4,
+        1.45,
+        1.55
+      ],
+      "model_center_local": [
+        0.0,
+        0.0
+      ],
+      "model_center_world": [
+        61.05,
+        6.7
+      ],
+      "model_count": 1,
+      "models": [
+        {
+          "format": "step",
+          "local_bbox": [
+            -1.4,
+            -1.45,
+            0.0,
+            1.4,
+            1.45,
+            1.55
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "point_count": 224,
+          "raw_path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+          "resolved_path": "/tmp/modelroot031b/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+          "rotate_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transformed_local_bbox": [
+            -1.4,
+            -1.45,
+            0.0,
+            1.4,
+            1.45,
+            1.55
+          ],
+          "vertex_point_count": null
+        }
+      ],
+      "pad_bbox_local": [
+        -1.7999999999999998,
+        -1.25,
+        0.0,
+        1.7999999999999998,
+        1.25,
+        0.0
+      ],
+      "pad_centroid_local": [
+        -0.2274999999999999,
+        0.0
+      ],
+      "pad_centroid_world": [
+        60.8225,
+        6.7
+      ],
+      "pad_count": 5,
+      "ref": "U1",
+      "rotation": 0.0,
+      "status": "PASS"
+    },
+    {
+      "at": [
+        6.0,
+        30.9
+      ],
+      "findings": [],
+      "footprint": "BUS_PCIexpress_x16",
+      "metrics": null,
+      "model_count": 0,
+      "pad_count": 164,
+      "ref": "J6",
+      "rotation": 0.0,
+      "status": "NO_MODEL"
+    },
+    {
+      "at": [
+        82.43,
+        8.47
+      ],
+      "findings": [],
+      "footprint": "R_0402_1005Metric",
+      "metrics": {
+        "center_offset_mm": 0.0,
+        "center_offset_ratio": 0.0,
+        "model_size_xy_mm": [
+          1.0,
+          0.5
+        ],
+        "pad_center_inside_ratio": 0.0,
+        "pitch": null,
+        "registration": null
+      },
+      "model_bbox_local": [
+        -0.5,
+        -0.25,
+        -2.775557561563e-17,
+        0.5,
+        0.25,
+        0.35
+      ],
+      "model_center_local": [
+        0.0,
+        0.0
+      ],
+      "model_center_world": [
+        82.43,
+        8.47
+      ],
+      "model_count": 1,
+      "models": [
+        {
+          "format": "step",
+          "local_bbox": [
+            -0.5,
+            -0.25,
+            -2.775557561563e-17,
+            0.5,
+            0.25,
+            0.35
+          ],
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "point_count": 61,
+          "raw_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+          "resolved_path": "/tmp/modelroot031b/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+          "rotate_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "transformed_local_bbox": [
+            -0.5,
+            -0.25,
+            -2.775557561563e-17,
+            0.5,
+            0.25,
+            0.35
+          ],
+          "vertex_point_count": null
+        }
+      ],
+      "pad_bbox_local": [
+        -0.78,
+        -0.32,
+        0.0,
+        0.78,
+        0.32,
+        0.0
+      ],
+      "pad_centroid_local": [
+        0.0,
+        0.0
+      ],
+      "pad_centroid_world": [
+        82.43,
+        8.47
+      ],
+      "pad_count": 2,
+      "ref": "R2",
+      "rotation": 0.0,
+      "status": "PASS"
+    }
+  ],
+  "footprints_total": 17,
+  "footprints_with_models": 11,
+  "model_count": 11,
+  "model_root": "/tmp/modelroot031b",
+  "no_model_refs": [
+    "H2",
+    "H1",
+    "TP2",
+    "TP3",
+    "TP1",
+    "J6"
+  ],
+  "project_root": "/home/fila/jqdDev_2025/ic_hw/m2ep/rcore-project/out/06-construction/rectified-033/routed/engine-033/drc-033",
+  "registration": {
+    "enabled": true,
+    "feature_source": "STEP VERTEX_POINT (K1-REV-35)",
+    "targets": 1
+  },
+  "render_spec": "/home/fila/jqdDev_2025/ic_hw/m2ep/rcore-project/out/06-construction/rectified-033/routed/engine-033/model-alignment/render-spec.json",
+  "schema": "rcore-model-alignment/v1",
+  "thresholds": {
+    "max_center_offset_ratio": 0.5,
+    "max_model_span_ratio": 2.5,
+    "max_pitch_deviation_mm": 0.05,
+    "min_model_span_ratio": 1.0
+  },
+  "verdict": "PASS"
+}

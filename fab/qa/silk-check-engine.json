@@ -1,0 +1,351 @@
+{
+  "bad_body_gap": [],
+  "bad_edge": [],
+  "bad_neighbor": [],
+  "bad_pad_overlap": [
+    {
+      "pad_index": 0,
+      "pad_of": "C1",
+      "ref": "C1"
+    },
+    {
+      "pad_index": 0,
+      "pad_of": "R4",
+      "ref": "R4"
+    },
+    {
+      "pad_index": 0,
+      "pad_of": "H2",
+      "ref": "H2"
+    },
+    {
+      "pad_index": 0,
+      "pad_of": "R5",
+      "ref": "R5"
+    },
+    {
+      "pad_index": 0,
+      "pad_of": "H1",
+      "ref": "H1"
+    },
+    {
+      "pad_index": 0,
+      "pad_of": "TP2",
+      "ref": "TP2"
+    },
+    {
+      "pad_index": 0,
+      "pad_of": "D1",
+      "ref": "D1"
+    },
+    {
+      "pad_index": 0,
+      "pad_of": "TP3",
+      "ref": "TP3"
+    },
+    {
+      "pad_index": 0,
+      "pad_of": "R3",
+      "ref": "R3"
+    },
+    {
+      "pad_index": 0,
+      "pad_of": "TP1",
+      "ref": "TP1"
+    },
+    {
+      "pad_index": 0,
+      "pad_of": "R1",
+      "ref": "R1"
+    },
+    {
+      "pad_index": 0,
+      "pad_of": "D1",
+      "ref": "J_PERST"
+    },
+    {
+      "pad_index": 0,
+      "pad_of": "R6",
+      "ref": "R6"
+    },
+    {
+      "pad_index": 1,
+      "pad_of": "U1",
+      "ref": "U1"
+    },
+    {
+      "pad_index": 0,
+      "pad_of": "J6",
+      "ref": "J6"
+    },
+    {
+      "pad_index": 0,
+      "pad_of": "R2",
+      "ref": "R2"
+    }
+  ],
+  "bad_silk_overlap": [
+    {
+      "ref": "J_PERST",
+      "silk_of": "D1"
+    }
+  ],
+  "bad_value": [
+    {
+      "expected": "MountingHole M2.5 NPTH",
+      "ref": "H2",
+      "value": "MountingHole_M3"
+    },
+    {
+      "expected": "MountingHole M2.5 NPTH",
+      "ref": "H1",
+      "value": "MountingHole_M3"
+    },
+    {
+      "expected": "LED",
+      "ref": "D1",
+      "value": "ESD_TVS_DNP"
+    },
+    {
+      "expected": "220R",
+      "ref": "R3",
+      "value": "0R"
+    },
+    {
+      "expected": "10K",
+      "ref": "R1",
+      "value": "10k"
+    },
+    {
+      "expected": "STM32G0B1KBU6N",
+      "ref": "U1",
+      "value": "SN74LVC1G17"
+    },
+    {
+      "expected": "PinHeader 1x02",
+      "ref": "J6",
+      "value": "CEM_X16_EDGE"
+    }
+  ],
+  "board": "/home/fila/jqdDev_2025/ic_hw/m2ep/rcore-project/out/06-construction/rectified-033/routed/engine-033/drc-033/board.kicad_pcb",
+  "board_sha256": "984656f7566484ffaf2c3d1816fcef1a46928a2d0b3d9a07f85a3dd2a554553c",
+  "command": "rcore board silk-check",
+  "criteria": "reference text bbox vs pads/silk/edge; body gap; neighbour anchor; Value == sch truth",
+  "details": [
+    {
+      "anchor_offset_mm": 0.0,
+      "body_gap_mm": 0.0,
+      "ref": "C1",
+      "text_bbox": [
+        76.309,
+        4.781,
+        78.071,
+        6.139
+      ],
+      "value": "100nF"
+    },
+    {
+      "anchor_offset_mm": 0.0,
+      "body_gap_mm": 0.0,
+      "ref": "R4",
+      "text_bbox": [
+        71.808,
+        4.791,
+        73.572,
+        6.149
+      ],
+      "value": "0R"
+    },
+    {
+      "anchor_offset_mm": 0.0,
+      "body_gap_mm": 0.0,
+      "ref": "H2",
+      "text_bbox": [
+        90.7,
+        3.921,
+        92.5,
+        5.279
+      ],
+      "value": "MountingHole_M3"
+    },
+    {
+      "anchor_offset_mm": 0.0,
+      "body_gap_mm": 0.0,
+      "ref": "R5",
+      "text_bbox": [
+        74.068,
+        4.791,
+        75.832,
+        6.149
+      ],
+      "value": "0R"
+    },
+    {
+      "anchor_offset_mm": 0.0,
+      "body_gap_mm": 0.0,
+      "ref": "H1",
+      "text_bbox": [
+        1.2,
+        3.921,
+        3.0,
+        5.279
+      ],
+      "value": "MountingHole_M3"
+    },
+    {
+      "anchor_offset_mm": 0.0,
+      "body_gap_mm": 0.0,
+      "ref": "TP2",
+      "text_bbox": [
+        84.511,
+        5.621,
+        87.089,
+        6.979
+      ],
+      "value": "TP_REFCLK_N"
+    },
+    {
+      "anchor_offset_mm": 0.0,
+      "body_gap_mm": 0.0,
+      "ref": "D1",
+      "text_bbox": [
+        74.736,
+        16.496,
+        76.494,
+        17.854
+      ],
+      "value": "ESD_TVS_DNP"
+    },
+    {
+      "anchor_offset_mm": 0.0,
+      "body_gap_mm": 0.0,
+      "ref": "TP3",
+      "text_bbox": [
+        63.511,
+        5.621,
+        66.089,
+        6.979
+      ],
+      "value": "TP_CEM_PERST_N"
+    },
+    {
+      "anchor_offset_mm": 0.0,
+      "body_gap_mm": 0.0,
+      "ref": "R3",
+      "text_bbox": [
+        83.808,
+        7.791,
+        85.572,
+        9.149
+      ],
+      "value": "0R"
+    },
+    {
+      "anchor_offset_mm": 0.0,
+      "body_gap_mm": 0.0,
+      "ref": "TP1",
+      "text_bbox": [
+        81.511,
+        5.621,
+        84.089,
+        6.979
+      ],
+      "value": "TP_REFCLK_P"
+    },
+    {
+      "anchor_offset_mm": 0.0,
+      "body_gap_mm": 0.0,
+      "ref": "R1",
+      "text_bbox": [
+        69.548,
+        4.791,
+        71.312,
+        6.149
+      ],
+      "value": "10k"
+    },
+    {
+      "anchor_offset_mm": 0.0,
+      "body_gap_mm": 0.0,
+      "ref": "J_PERST",
+      "text_bbox": [
+        69.043,
+        17.316,
+        74.547,
+        18.674
+      ],
+      "value": "Conn_01x03_keyed"
+    },
+    {
+      "anchor_offset_mm": 0.0,
+      "body_gap_mm": 0.0,
+      "ref": "R6",
+      "text_bbox": [
+        77.688,
+        15.991,
+        79.452,
+        17.349
+      ],
+      "value": "DNP"
+    },
+    {
+      "anchor_offset_mm": 0.0,
+      "body_gap_mm": 0.0,
+      "ref": "J_SLIMSAS",
+      "text_bbox": [
+        21.146,
+        7.221,
+        28.354,
+        8.579
+      ],
+      "value": "U10A474250T SFF-8654 8i RA edge-mount (BUY-SAMPLE VERIFY)"
+    },
+    {
+      "anchor_offset_mm": 0.0,
+      "body_gap_mm": 0.0,
+      "ref": "U1",
+      "text_bbox": [
+        60.15,
+        6.021,
+        61.95,
+        7.379
+      ],
+      "value": "SN74LVC1G17"
+    },
+    {
+      "anchor_offset_mm": 0.0,
+      "body_gap_mm": 0.0,
+      "ref": "J6",
+      "text_bbox": [
+        5.214,
+        30.221,
+        6.786,
+        31.579
+      ],
+      "value": "CEM_X16_EDGE"
+    },
+    {
+      "anchor_offset_mm": 0.0,
+      "body_gap_mm": 0.0,
+      "ref": "R2",
+      "text_bbox": [
+        81.548,
+        7.791,
+        83.312,
+        9.149
+      ],
+      "value": "0R"
+    }
+  ],
+  "engine_run_id": "silk-check-b85693b4b1979a06",
+  "footprints": 17,
+  "max_anchor_offset_mm": 0.0,
+  "max_gap_mm": 0.75,
+  "overlap_tolerance_mm": 0.08,
+  "schema": "rcore-silk-check/v1",
+  "standing_exemptions": [],
+  "value_truth_checked_refs": 60,
+  "value_truth_sha256": "e96e1bcb1eb9b1d24192bc72657f316fb611e2f1812ec8e74b803eec78b50df4",
+  "value_truth_source": "project_data",
+  "verdict": "FAIL"
+}

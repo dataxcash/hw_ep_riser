@@ -1,0 +1,18 @@
+Ref,Val,Package,PosX_mm,PosY_mm,Rot,Side,Assemble,CoordinateSource,Note
+C1,100nF,C_0402_1005Metric,77.190,5.460,0.000,top,yes,footprint_origin,
+D1,ESD_TVS_DNP,D_SOD-323,75.615,17.175,0.000,top,yes,footprint_origin,
+H1,MountingHole_M3,MountingHole_3.2mm_M3,2.100,4.600,0.000,top,no,footprint_origin,"M3 NPTH mounting hole; board feature, not a placed part"
+H2,MountingHole_M3,MountingHole_3.2mm_M3,91.600,4.600,0.000,top,no,footprint_origin,"M3 NPTH mounting hole; board feature, not a placed part"
+J_PERST,Conn_01x03_keyed,PinHeader_1x03_P2.54mm_Vertical,71.795,20.535,0.000,top,yes,pad_bbox_center,
+J_SLIMSAS,U10A474250T SFF-8654 8i RA edge-mount (BUY-SAMPLE VERIFY),U10A474250T-SFF-8654-8i-RA (no lib-id; BUY-SAMPLE VERIFY),24.750,8.300,0.000,top,yes,pad_bbox_center,SFF-8654 8i RA edge-mount; lib-id empty in source PCB; U10A474250T drawing BUY-SAMPLE VERIFY; opening overhangs board edge y~-0.55 mm (outward)
+J6,CEM_X16_EDGE,BUS_PCIexpress_x16,47.500,30.900,0.000,top,no,pad_bbox_center,card-edge gold fingers etched on the card; not a placed part
+R1,10k,R_0402_1005Metric,70.430,5.470,0.000,top,yes,footprint_origin,
+R2,0R,R_0402_1005Metric,82.430,8.470,0.000,top,yes,footprint_origin,
+R3,0R,R_0402_1005Metric,84.690,8.470,0.000,top,yes,footprint_origin,
+R4,0R,R_0402_1005Metric,72.690,5.470,0.000,top,yes,footprint_origin,
+R5,0R,R_0402_1005Metric,74.950,5.470,0.000,top,yes,footprint_origin,
+R6,DNP,R_0402_1005Metric,78.570,16.670,0.000,top,yes,footprint_origin,
+TP1,TP_REFCLK_P,TestPoint_Pad_D1.5mm,82.800,6.300,0.000,top,no,footprint_origin,bare copper test pad (no part); probe point only
+TP2,TP_REFCLK_N,TestPoint_Pad_D1.5mm,85.800,6.300,0.000,top,no,footprint_origin,bare copper test pad (no part); probe point only
+TP3,TP_CEM_PERST_N,TestPoint_Pad_D1.5mm,64.800,6.300,0.000,top,no,footprint_origin,bare copper test pad (no part); probe point only
+U1,SN74LVC1G17,SOT-23-5,61.050,6.700,0.000,top,yes,footprint_origin,

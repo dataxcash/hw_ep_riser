@@ -1,0 +1,330 @@
+{
+ "schema": "m2ep-fab-selfcheck/v2",
+ "job": "m2ep_routed_ecn033_final-job.gbrjob",
+ "general": {
+  "ProjectId": {
+   "Name": "m2ep_routed_ecn033_final",
+   "GUID": "6d326570-5f72-46f7-9574-65645f65636e",
+   "Revision": "rev?"
+  },
+  "Size": {
+   "X": 95.05,
+   "Y": 35.05
+  },
+  "LayerNumber": 6,
+  "BoardThickness": 1.6,
+  "Finish": "None"
+ },
+ "layers_expected": 13,
+ "layers_found": 13,
+ "layer_files": [
+  {
+   "path": "m2ep_routed_ecn033_final-F_Cu.gtl",
+   "function": "Copper,L1,Top",
+   "polarity": "Positive",
+   "exists": true,
+   "kind": "copper",
+   "empty_legal": false,
+   "format": "%FSLAX46Y46*%",
+   "unit": "mm",
+   "apertures": 14,
+   "flashes": 1167,
+   "draws": 5479,
+   "regions": 1,
+   "content_marks": 6661,
+   "bbox_mm": [
+    0.5,
+    -34.499,
+    94.499,
+    -0.5
+   ]
+  },
+  {
+   "path": "m2ep_routed_ecn033_final-In1_Cu.g1",
+   "function": "Copper,L2,Inr",
+   "polarity": "Positive",
+   "exists": true,
+   "kind": "copper",
+   "empty_legal": false,
+   "format": "%FSLAX46Y46*%",
+   "unit": "mm",
+   "apertures": 4,
+   "flashes": 987,
+   "draws": 2875,
+   "regions": 1,
+   "content_marks": 3867,
+   "bbox_mm": [
+    0.5,
+    -34.499,
+    94.499,
+    -0.5
+   ]
+  },
+  {
+   "path": "m2ep_routed_ecn033_final-In2_Cu.g2",
+   "function": "Copper,L3,Inr",
+   "polarity": "Positive",
+   "exists": true,
+   "kind": "copper",
+   "empty_legal": false,
+   "format": "%FSLAX46Y46*%",
+   "unit": "mm",
+   "apertures": 6,
+   "flashes": 1008,
+   "draws": 6986,
+   "regions": 0,
+   "content_marks": 8000,
+   "bbox_mm": [
+    0.525,
+    -34.2,
+    93.975,
+    -0.525
+   ]
+  },
+  {
+   "path": "m2ep_routed_ecn033_final-In3_Cu.g3",
+   "function": "Copper,L4,Inr",
+   "polarity": "Positive",
+   "exists": true,
+   "kind": "copper",
+   "empty_legal": false,
+   "format": "%FSLAX46Y46*%",
+   "unit": "mm",
+   "apertures": 5,
+   "flashes": 960,
+   "draws": 1896,
+   "regions": 1,
+   "content_marks": 2862,
+   "bbox_mm": [
+    0.5,
+    -34.499,
+    94.499,
+    -0.5
+   ]
+  },
+  {
+   "path": "m2ep_routed_ecn033_final-In4_Cu.g4",
+   "function": "Copper,L5,Inr",
+   "polarity": "Positive",
+   "exists": true,
+   "kind": "copper",
+   "empty_legal": false,
+   "format": "%FSLAX46Y46*%",
+   "unit": "mm",
+   "apertures": 5,
+   "flashes": 960,
+   "draws": 0,
+   "regions": 0,
+   "content_marks": 965,
+   "bbox_mm": [
+    0.525,
+    -33.875,
+    93.975,
+    -0.525
+   ]
+  },
+  {
+   "path": "m2ep_routed_ecn033_final-B_Cu.gbl",
+   "function": "Copper,L6,Bot",
+   "polarity": "Positive",
+   "exists": true,
+   "kind": "copper",
+   "empty_legal": false,
+   "format": "%FSLAX46Y46*%",
+   "unit": "mm",
+   "apertures": 9,
+   "flashes": 1042,
+   "draws": 10606,
+   "regions": 5,
+   "content_marks": 11662,
+   "bbox_mm": [
+    0.5,
+    -34.499,
+    94.499,
+    -0.5
+   ]
+  },
+  {
+   "path": "m2ep_routed_ecn033_final-F_Paste.gtp",
+   "function": "SolderPaste,Top",
+   "polarity": "Positive",
+   "exists": true,
+   "kind": "paste",
+   "empty_legal": false,
+   "format": "%FSLAX46Y46*%",
+   "unit": "mm",
+   "apertures": 5,
+   "flashes": 95,
+   "draws": 0,
+   "regions": 0,
+   "content_marks": 100,
+   "bbox_mm": [
+    13.95,
+    -17.175,
+    85.2,
+    -5.46
+   ]
+  },
+  {
+   "path": "m2ep_routed_ecn033_final-B_Paste.gbp",
+   "function": "SolderPaste,Bot",
+   "polarity": "Positive",
+   "exists": true,
+   "kind": "paste",
+   "empty_legal": true,
+   "format": "%FSLAX46Y46*%",
+   "unit": "mm",
+   "apertures": 0,
+   "flashes": 0,
+   "draws": 0,
+   "regions": 0,
+   "content_marks": 0,
+   "bbox_mm": null
+  },
+  {
+   "path": "m2ep_routed_ecn033_final-F_Silkscreen.gto",
+   "function": "Legend,Top",
+   "polarity": "Positive",
+   "exists": true,
+   "kind": "legend",
+   "empty_legal": false,
+   "format": "%FSLAX46Y46*%",
+   "unit": "mm",
+   "apertures": 1,
+   "flashes": 0,
+   "draws": 335,
+   "regions": 1,
+   "content_marks": 337,
+   "bbox_mm": [
+    57.021,
+    -24.455,
+    86.75,
+    -4.86
+   ]
+  },
+  {
+   "path": "m2ep_routed_ecn033_final-B_Silkscreen.gbo",
+   "function": "Legend,Bot",
+   "polarity": "Positive",
+   "exists": true,
+   "kind": "legend",
+   "empty_legal": true,
+   "format": "%FSLAX46Y46*%",
+   "unit": "mm",
+   "apertures": 0,
+   "flashes": 0,
+   "draws": 0,
+   "regions": 0,
+   "content_marks": 0,
+   "bbox_mm": null
+  },
+  {
+   "path": "m2ep_routed_ecn033_final-F_Mask.gts",
+   "function": "SolderMask,Top",
+   "polarity": "Negative",
+   "exists": true,
+   "kind": "mask",
+   "empty_legal": false,
+   "format": "%FSLAX46Y46*%",
+   "unit": "mm",
+   "apertures": 0,
+   "flashes": 0,
+   "draws": 1140,
+   "regions": 180,
+   "content_marks": 1320,
+   "bbox_mm": [
+    5.7,
+    -32.4,
+    89.3,
+    -5.15
+   ]
+  },
+  {
+   "path": "m2ep_routed_ecn033_final-B_Mask.gbs",
+   "function": "SolderMask,Bot",
+   "polarity": "Negative",
+   "exists": true,
+   "kind": "mask",
+   "empty_legal": false,
+   "format": "%FSLAX46Y46*%",
+   "unit": "mm",
+   "apertures": 0,
+   "flashes": 0,
+   "draws": 328,
+   "regions": 82,
+   "content_marks": 410,
+   "bbox_mm": [
+    5.7,
+    -32.4,
+    89.3,
+    -29.4
+   ]
+  },
+  {
+   "path": "m2ep_routed_ecn033_final-Edge_Cuts.gm1",
+   "function": "Profile",
+   "polarity": "Positive",
+   "exists": true,
+   "kind": "profile",
+   "empty_legal": false,
+   "format": "%FSLAX46Y46*%",
+   "unit": "mm",
+   "apertures": 1,
+   "flashes": 0,
+   "draws": 18,
+   "regions": 0,
+   "content_marks": 19,
+   "bbox_mm": [
+    0.0,
+    -35.0,
+    95.0,
+    0.0
+   ]
+  }
+ ],
+ "drill": {
+  "pth": 1009,
+  "npth": 4,
+  "pth_npth_total": 1013,
+  "blind": 49,
+  "buried": 22,
+  "total_holes": 1013,
+  "files": [
+   {
+    "file": "m2ep_routed_ecn033_final-PTH.drl",
+    "type": "PTH",
+    "holes": 938
+   },
+   {
+    "file": "m2ep_routed_ecn033_final-front-in2.drl",
+    "type": "BLIND",
+    "holes": 49
+   },
+   {
+    "file": "m2ep_routed_ecn033_final-back-in2.drl",
+    "type": "BURIED",
+    "holes": 21
+   },
+   {
+    "file": "m2ep_routed_ecn033_final-back-in3.drl",
+    "type": "BURIED",
+    "holes": 1
+   },
+   {
+    "file": "m2ep_routed_ecn033_final-NPTH.drl",
+    "type": "NPTH",
+    "holes": 4
+   }
+  ]
+ },
+ "advisories": [
+  "blind/buried vias present: blind=49, buried=22; requires sequential lamination / HDI-class process, not a plain 6L through-hole build"
+ ],
+ "problems": [],
+ "pass": true,
+ "notes": [
+  "SolderMask layers are negative-polarity G36/G37 region fills (no %ADD apertures); 'regions' counted as content.",
+  "Empty SolderPaste/Legend shell files on a side with no items are legal (empty_legal=true).",
+  "Edge_Cuts job FileFunction='Profile', Gerber header FileFunction='Profile,NP'; matched by prefix."
+ ]
+}

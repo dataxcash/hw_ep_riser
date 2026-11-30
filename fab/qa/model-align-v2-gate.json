@@ -1,0 +1,62 @@
+{
+ "schema": "m2ep-model-align-v2-gate/v1",
+ "positive": {
+  "report": "rcore-project/out/06-construction/rectified-033/routed/engine-033/model-alignment/model_alignment.json",
+  "verdict": "PASS",
+  "error_count": 0,
+  "registration": {
+   "enabled": true,
+   "feature_source": "STEP VERTEX_POINT (K1-REV-35)",
+   "targets": 1
+  },
+  "sha256": "f392064c01505de1558e5c32fee646e56653fafc844aece4da5170cb9cc1053f",
+  "max_residual_mm": 0.0549339822399979,
+  "rms_residual_mm": 0.03884421940919733,
+  "row_pitch_error_mm": 0.054999999475000116,
+  "seat_z_mm": -8.881784197001252e-16,
+  "opening_outward": true,
+  "vertex_point_count": 2698
+ },
+ "negatives": [
+  {
+   "case": "wrong-face-flip-rx90",
+   "verdict": "FAIL",
+   "errors": [
+    "E_MODEL_ALIGNMENT_REGISTRATION_FEATURES_MISSING"
+   ],
+   "exit": 1,
+   "sha256": "3c86f204742aeedc5a1297990306326b6791f91c9cad1d6cbedcfa0104d21958"
+  },
+  {
+   "case": "wrong-face-z-2.62",
+   "verdict": "FAIL",
+   "errors": [
+    "E_MODEL_ALIGNMENT_REGISTRATION_FEATURES_MISSING"
+   ],
+   "exit": 1,
+   "sha256": "d7364625967b4a2d1da31dda07d66d626da943656b3e6afda0ad4776419ca463"
+  },
+  {
+   "case": "wrong-offset-y+1mm",
+   "verdict": "FAIL",
+   "errors": [
+    "E_MODEL_ALIGNMENT_REGISTRATION_MAX",
+    "E_MODEL_ALIGNMENT_REGISTRATION_RMS"
+   ],
+   "exit": 1,
+   "sha256": "615edef02db66d23b6417dbe92df66d057041c0f6e5c861bbab42bf9135d1d72"
+  },
+  {
+   "case": "wrong-rotation-rz0",
+   "verdict": "FAIL",
+   "errors": [
+    "E_MODEL_ALIGNMENT_REGISTRATION_MAX",
+    "E_MODEL_ALIGNMENT_REGISTRATION_RMS",
+    "E_MODEL_ALIGNMENT_REGISTRATION_OPENING"
+   ],
+   "exit": 1,
+   "sha256": "925465cd05d8d3813ca1532ea2faa100256992313541c3743971f02aa1e72903"
+  }
+ ],
+ "pass": true
+}

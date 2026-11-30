@@ -1,0 +1,164 @@
+{
+  "edge_keepout": {
+    "enabled": true,
+    "evaluated": 13,
+    "pass": true,
+    "threshold_mm": 2.0,
+    "violations": []
+  },
+  "engine_run_id": "layout-quality-da0cea3e629a9ff3",
+  "errors": [],
+  "gate_id": "m2ep-layout-quality",
+  "gate_sha256": "8443dfc809741e2524abd080e4a9240e207a2d58eb0de44854ba91a26e0f591e",
+  "input_sha256": {
+    "gate": "8443dfc809741e2524abd080e4a9240e207a2d58eb0de44854ba91a26e0f591e",
+    "pcb": "984656f7566484ffaf2c3d1816fcef1a46928a2d0b3d9a07f85a3dd2a554553c",
+    "plan": "7c0f1b6917871dd1861009e28af36f79d69388a3b7627cabb3b04cb90b405f32"
+  },
+  "pass": true,
+  "route_inflation": {
+    "enabled": true,
+    "evaluated": 32,
+    "pair_summary": [
+      {
+        "actual_mm": 63.141422,
+        "manhattan_mm": 49.4,
+        "pair": "PER0",
+        "pass": true,
+        "ratio": 1.278166
+      },
+      {
+        "actual_mm": 64.441422,
+        "manhattan_mm": 55.8,
+        "pair": "PER1",
+        "pass": true,
+        "ratio": 1.154864
+      },
+      {
+        "actual_mm": 66.741422,
+        "manhattan_mm": 53.0,
+        "pair": "PER2",
+        "pass": true,
+        "ratio": 1.259272
+      },
+      {
+        "actual_mm": 66.741422,
+        "manhattan_mm": 57.4,
+        "pair": "PER3",
+        "pass": true,
+        "ratio": 1.162743
+      },
+      {
+        "actual_mm": 77.541422,
+        "manhattan_mm": 65.8,
+        "pair": "PER4",
+        "pass": true,
+        "ratio": 1.178441
+      },
+      {
+        "actual_mm": 81.341422,
+        "manhattan_mm": 70.2,
+        "pair": "PER5",
+        "pass": true,
+        "ratio": 1.15871
+      },
+      {
+        "actual_mm": 79.341422,
+        "manhattan_mm": 67.4,
+        "pair": "PER6",
+        "pass": true,
+        "ratio": 1.177172
+      },
+      {
+        "actual_mm": 93.941422,
+        "manhattan_mm": 71.8,
+        "pair": "PER7",
+        "pass": true,
+        "ratio": 1.308376
+      },
+      {
+        "actual_mm": 54.1,
+        "manhattan_mm": 50.1,
+        "pair": "PET0",
+        "pass": true,
+        "ratio": 1.07984
+      },
+      {
+        "actual_mm": 60.5,
+        "manhattan_mm": 56.5,
+        "pair": "PET1",
+        "pass": true,
+        "ratio": 1.070796
+      },
+      {
+        "actual_mm": 57.7,
+        "manhattan_mm": 53.7,
+        "pair": "PET2",
+        "pass": true,
+        "ratio": 1.074488
+      },
+      {
+        "actual_mm": 62.1,
+        "manhattan_mm": 58.1,
+        "pair": "PET3",
+        "pass": true,
+        "ratio": 1.068847
+      },
+      {
+        "actual_mm": 74.9,
+        "manhattan_mm": 66.5,
+        "pair": "PET4",
+        "pass": true,
+        "ratio": 1.126316
+      },
+      {
+        "actual_mm": 78.6,
+        "manhattan_mm": 70.9,
+        "pair": "PET5",
+        "pass": true,
+        "ratio": 1.108604
+      },
+      {
+        "actual_mm": 80.3,
+        "manhattan_mm": 68.1,
+        "pair": "PET6",
+        "pass": true,
+        "ratio": 1.179148
+      },
+      {
+        "actual_mm": 84.5,
+        "manhattan_mm": 72.5,
+        "pair": "PET7",
+        "pass": true,
+        "ratio": 1.165517
+      }
+    ],
+    "pass": true,
+    "ratio_max": 1.5,
+    "violations": []
+  },
+  "schema": "rcore-layout-quality/v1",
+  "space_balance": {
+    "balance_index": 32036526.88891,
+    "edge_area_mm2": 190.0,
+    "edge_band_mm": 2.0,
+    "edge_occ_mm2": 0.0,
+    "edge_utilization": 0.0,
+    "enabled": true,
+    "interior_area_mm2": 2617.25,
+    "interior_bbox": [
+      0.0,
+      2.0,
+      95.0,
+      29.55
+    ],
+    "interior_occ_mm2": 83.8476,
+    "interior_utilization": 0.032037,
+    "pass": true,
+    "thresholds": {
+      "balance_index_min": 0.25,
+      "edge_utilization_max": 0.02,
+      "interior_utilization_min": 0.005
+    }
+  }
+}

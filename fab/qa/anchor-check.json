@@ -1,0 +1,67 @@
+{
+ "schema": "m2ep-render-anchor-check/v1",
+ "command": "auxiliary pixel-domain check of engine render spec",
+ "pass": true,
+ "board": "rcore-project/out/06-construction/rectified-033/routed/engine-033/drc-033/board.kicad_pcb",
+ "board_sha256": "984656f7566484ffaf2c3d1816fcef1a46928a2d0b3d9a07f85a3dd2a554553c",
+ "render_spec": "rcore-project/out/06-construction/rectified-033/routed/engine-033/model-alignment/render-spec.json",
+ "render_spec_sha256": "ee6b77abaaee7e95dbd3457f5974ad197f8c7a98716e132bde56f23034ebe60c",
+ "pads_image": {
+  "path": "rcore-project/out/card033/render-local/view_local_top_pads.png",
+  "sha256": "1ab6a1bcb0035cfa58062b8890da56a4a5a4bbf5044117d3e242cfde1ec2d7a1",
+  "bytes": 148416,
+  "width": 1992,
+  "height": 1176,
+  "mode": "RGBA",
+  "opaque": true
+ },
+ "model_image": {
+  "path": "rcore-project/out/card033/render-local/view_local_top_model.png",
+  "sha256": "20f9b93eb4ccb71fe2688299f7090a1289e50929f0894938f3e4663a339f285b",
+  "bytes": 272156,
+  "width": 1992,
+  "height": 1176,
+  "mode": "RGBA",
+  "opaque": true
+ },
+ "pad_detection": {
+  "expected": 74,
+  "detected": 74,
+  "two_rows": [
+   37,
+   37
+  ]
+ },
+ "camera_fit": {
+  "x_scale_px_per_mm": 48.766990674885406,
+  "x_offset_px": -211.75328947368448,
+  "y_scale_px_per_mm": 48.93617021276597,
+  "y_offset_px": 200.29787234042593,
+  "pad_center_residual_px_max": 0.27050734945441945,
+  "pad_center_residual_mm_max": 0.005537330563245035
+ },
+ "contact_anchor_count": 74,
+ "max_anchor_to_pad_mm": 0.05493398223999968,
+ "threshold_mm": 0.08,
+ "all_anchor_pixels_inside_pad_bbox": true,
+ "rows": [
+  {
+   "pad_row": "A",
+   "contact_center_y_mm": 4.600066017234999,
+   "anchor_count": 37,
+   "max_anchor_to_pad_mm": 6.601723499954915e-05,
+   "mean_anchor_to_pad_mm": 6.601723499954915e-05
+  },
+  {
+   "pad_row": "B",
+   "contact_center_y_mm": 6.895066017759999,
+   "anchor_count": 37,
+   "max_anchor_to_pad_mm": 0.05493398223999968,
+   "mean_anchor_to_pad_mm": 0.05493398223999968
+  }
+ ],
+ "artifacts": {
+  "anchors_png": "rcore-project/out/card033/render-local/pad-align-anchors.png",
+  "overlay_png": "rcore-project/out/card033/render-local/pad-align-overlay.png"
+ }
+}

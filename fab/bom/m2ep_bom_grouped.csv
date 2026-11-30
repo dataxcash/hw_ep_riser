@@ -1,0 +1,14 @@
+qty,value,footprint,type,assemble,refs,note
+4,0R,R_0402_1005Metric,SMD,yes,R2 R3 R4 R5,
+1,100nF,C_0402_1005Metric,SMD,yes,C1,
+1,10k,R_0402_1005Metric,SMD,yes,R1,
+1,CEM_X16_EDGE,BUS_PCIexpress_x16,mech,no,J6,CEM x16 gold fingers etched on the card; not a placed part
+1,Conn_01x03_keyed,PinHeader_1x03_P2.54mm_Vertical,TH,yes,J_PERST,
+1,DNP,R_0402_1005Metric,SMD,yes,R6,
+1,ESD_TVS_DNP,D_SOD-323,SMD,yes,D1,
+2,MountingHole_M3,MountingHole_3.2mm_M3,NPTH-mech,no,H1 H2,"M3 NPTH mounting hole; board feature, not a placed part"
+1,SN74LVC1G17,SOT-23-5,SMD,yes,U1,
+1,TP_CEM_PERST_N,TestPoint_Pad_D1.5mm,SMD,no,TP3,"bare copper test pad; probe point only, not a placed part"
+1,TP_REFCLK_N,TestPoint_Pad_D1.5mm,SMD,no,TP2,"bare copper test pad; probe point only, not a placed part"
+1,TP_REFCLK_P,TestPoint_Pad_D1.5mm,SMD,no,TP1,"bare copper test pad; probe point only, not a placed part"
+1,U10A474250T SFF-8654 8i RA edge-mount (BUY-SAMPLE VERIFY),U10A474250T-SFF-8654-8i-RA (no lib-id; BUY-SAMPLE VERIFY),SMD+TH+NPTH,yes,J_SLIMSAS,SFF-8654 8i right-angle edge-mount engineering footprint; opening overhangs board edge ~0.55 mm; U10A474250T drawing and pad geometry must be verified on buy-sample

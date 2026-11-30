@@ -1,0 +1,314 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-30T16:37:05",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.5",
+    "schematic_parity": [],
+    "source": "board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [P3V3_CEM] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 62.2,
+                        "y": 5.8
+                    },
+                    "uuid": "49a69c94-fbc3-55fb-fdc2-4fa8719090a9"
+                },
+                {
+                    "description": "Via [P3V3_CEM] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 62.2,
+                        "y": 5.8
+                    },
+                    "uuid": "49a69c94-fbc3-55fb-fdc2-4fa8719090a9"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [P3V3_CEM] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 69.9,
+                        "y": 5.5
+                    },
+                    "uuid": "9f3e6e4e-bd0e-4661-1afd-71102e64fbc5"
+                },
+                {
+                    "description": "Via [P3V3_CEM] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 69.9,
+                        "y": 5.5
+                    },
+                    "uuid": "9f3e6e4e-bd0e-4661-1afd-71102e64fbc5"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 71.475,
+                        "y": 21.025
+                    },
+                    "uuid": "32bd7306-6ec9-35be-875b-4dafa20cf592"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of J_PERST",
+                    "pos": {
+                        "x": 71.795,
+                        "y": 20.535
+                    },
+                    "uuid": "562d4a1b-2024-4b71-b7f2-7aada205f661"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 26.55,
+                        "y": 12.0
+                    },
+                    "uuid": "d179794d-b111-e439-cd32-c28c8eaf653e"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 26.475,
+                        "y": 12.025
+                    },
+                    "uuid": "dba2dd48-c526-0a2b-e170-7fe1ba82c58d"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [PERST_BUF] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 71.8,
+                        "y": 18.0
+                    },
+                    "uuid": "87f1b7db-3029-0ffe-1ded-d0e4404b75d7"
+                },
+                {
+                    "description": "Via [PERST_BUF] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 71.8,
+                        "y": 18.0
+                    },
+                    "uuid": "87f1b7db-3029-0ffe-1ded-d0e4404b75d7"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [PERST_BUF] of J_PERST",
+                    "pos": {
+                        "x": 71.795,
+                        "y": 17.995
+                    },
+                    "uuid": "48a9e868-a558-441e-87cd-a4b5b5c64782"
+                },
+                {
+                    "description": "Via [PERST_BUF] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 71.8,
+                        "y": 18.0
+                    },
+                    "uuid": "87f1b7db-3029-0ffe-1ded-d0e4404b75d7"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [PERST_BUF] of J_PERST",
+                    "pos": {
+                        "x": 71.795,
+                        "y": 17.995
+                    },
+                    "uuid": "48a9e868-a558-441e-87cd-a4b5b5c64782"
+                },
+                {
+                    "description": "Via [PERST_BUF] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 71.8,
+                        "y": 18.0
+                    },
+                    "uuid": "87f1b7db-3029-0ffe-1ded-d0e4404b75d7"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [PERST_BUF] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 74.6,
+                        "y": 17.2
+                    },
+                    "uuid": "9098aafd-6995-e4bd-de2a-645ad253ded6"
+                },
+                {
+                    "description": "Via [PERST_BUF] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 74.6,
+                        "y": 17.2
+                    },
+                    "uuid": "9098aafd-6995-e4bd-de2a-645ad253ded6"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [REMOTE_PERST_N] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 59.9,
+                        "y": 5.1
+                    },
+                    "uuid": "0255d347-70fc-cfb2-eaf7-666bc94b64e0"
+                },
+                {
+                    "description": "Via [REMOTE_PERST_N] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 59.9,
+                        "y": 5.1
+                    },
+                    "uuid": "0255d347-70fc-cfb2-eaf7-666bc94b64e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [PERST_BUF] of J_PERST",
+                    "pos": {
+                        "x": 71.795,
+                        "y": 17.995
+                    },
+                    "uuid": "48a9e868-a558-441e-87cd-a4b5b5c64782"
+                },
+                {
+                    "description": "Via [PERST_BUF] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 71.8,
+                        "y": 18.0
+                    },
+                    "uuid": "87f1b7db-3029-0ffe-1ded-d0e4404b75d7"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [PERST_BUF] of J_PERST",
+                    "pos": {
+                        "x": 71.795,
+                        "y": 17.995
+                    },
+                    "uuid": "48a9e868-a558-441e-87cd-a4b5b5c64782"
+                },
+                {
+                    "description": "Via [PERST_BUF] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 71.8,
+                        "y": 18.0
+                    },
+                    "uuid": "87f1b7db-3029-0ffe-1ded-d0e4404b75d7"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2495 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 71.475,
+                        "y": 21.025
+                    },
+                    "uuid": "32bd7306-6ec9-35be-875b-4dafa20cf592"
+                },
+                {
+                    "description": "PTH pad 2 [GND] of J_PERST",
+                    "pos": {
+                        "x": 71.795,
+                        "y": 20.535
+                    },
+                    "uuid": "562d4a1b-2024-4b71-b7f2-7aada205f661"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        }
+    ]
+}

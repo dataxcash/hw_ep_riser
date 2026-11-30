@@ -1,0 +1,54 @@
+Drill report for m2ep_routed_ecn033_final.kicad_pcb
+Created on 2026-11-30T16:41:58
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  In1.Cu                    in1
+    L3 :  In2.Cu                    in2
+    L4 :  In3.Cu                    in3
+    L5 :  In4.Cu                    in4
+    L6 :  B.Cu                      back
+
+
+Drill file 'm2ep_routed_ecn033_final-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.200mm  0.0079"  (931 holes))
+    T2  0.660mm  0.0260"  (4 holes))
+    T3  1.000mm  0.0394"  (3 holes))
+
+    Total plated holes count 938
+
+
+Drill file 'm2ep_routed_ecn033_final-front-in2.drl' contains
+    holes connecting layer pair: 'F.Cu and In2.Cu' (blind vias):
+    =============================================================
+    T1  0.200mm  0.0079"  (49 holes))
+
+    Total plated holes count 49
+
+
+Drill file 'm2ep_routed_ecn033_final-back-in2.drl' contains
+    holes connecting layer pair: 'B.Cu and In2.Cu' (buried vias):
+    =============================================================
+    T1  0.200mm  0.0079"  (21 holes))
+
+    Total plated holes count 21
+
+
+Drill file 'm2ep_routed_ecn033_final-back-in3.drl' contains
+    holes connecting layer pair: 'B.Cu and In3.Cu' (buried vias):
+    =============================================================
+    T1  0.150mm  0.0059"  (1 hole)
+
+    Total plated holes count 1
+
+
+Drill file 'm2ep_routed_ecn033_final-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+    T1  1.300mm  0.0512"  (2 holes))
+    T2  3.200mm  0.1260"  (2 holes))
+
+    Total unplated holes count 4

@@ -1,0 +1,16 @@
+{
+ "schema": "m2ep-bin-sha/v1",
+ "head": "da2628e1f41b05f317818e4d8a7059cee3206816",
+ "commits": 0,
+ "paths": [
+  {
+   "path": "/home/fila/jqdDev_2025/ic_hw/rcore/target/release/rcore-cli",
+   "sha256": "16e058cecf5b1f600ccb51df5233ef247a6d948117377e1246dc0107e081a852"
+  },
+  {
+   "path": "/mnt/nvme/cargo-target/release/rcore-cli",
+   "sha256": "16e058cecf5b1f600ccb51df5233ef247a6d948117377e1246dc0107e081a852"
+  }
+ ],
+ "equal": true
+}

@@ -1,0 +1,156 @@
+{
+ "schema": "m2ep-pair-skew-check/v1",
+ "source": "/home/fila/jqdDev_2025/ic_hw/m2ep/rcore-project/out/06-construction/rectified-033/routed/engine-033/drc-033/board.kicad_pcb",
+ "measurement": "pcbnew GetLength() read-only, summed per net",
+ "max_skew_limit_mm": 0.127,
+ "pair_count": 16,
+ "pairs_pass": 16,
+ "max_skew_mm": 0.1,
+ "pass": true,
+ "pairs": [
+  {
+   "pair": "PET0",
+   "P_net": "PET0_P",
+   "N_net": "PET0_N",
+   "P_length_mm": 27.05,
+   "N_length_mm": 27.05,
+   "skew_mm": 0.0,
+   "pass": true
+  },
+  {
+   "pair": "PET1",
+   "P_net": "PET1_P",
+   "N_net": "PET1_N",
+   "P_length_mm": 30.25,
+   "N_length_mm": 30.25,
+   "skew_mm": 0.0,
+   "pass": true
+  },
+  {
+   "pair": "PET2",
+   "P_net": "PET2_P",
+   "N_net": "PET2_N",
+   "P_length_mm": 28.85,
+   "N_length_mm": 28.85,
+   "skew_mm": 0.0,
+   "pass": true
+  },
+  {
+   "pair": "PET3",
+   "P_net": "PET3_P",
+   "N_net": "PET3_N",
+   "P_length_mm": 31.05,
+   "N_length_mm": 31.05,
+   "skew_mm": 0.0,
+   "pass": true
+  },
+  {
+   "pair": "PET4",
+   "P_net": "PET4_P",
+   "N_net": "PET4_N",
+   "P_length_mm": 37.45,
+   "N_length_mm": 37.45,
+   "skew_mm": 0.0,
+   "pass": true
+  },
+  {
+   "pair": "PET5",
+   "P_net": "PET5_P",
+   "N_net": "PET5_N",
+   "P_length_mm": 39.35,
+   "N_length_mm": 39.25,
+   "skew_mm": 0.1,
+   "pass": true
+  },
+  {
+   "pair": "PET6",
+   "P_net": "PET6_P",
+   "N_net": "PET6_N",
+   "P_length_mm": 40.15,
+   "N_length_mm": 40.15,
+   "skew_mm": 0.0,
+   "pass": true
+  },
+  {
+   "pair": "PET7",
+   "P_net": "PET7_P",
+   "N_net": "PET7_N",
+   "P_length_mm": 42.25,
+   "N_length_mm": 42.25,
+   "skew_mm": 0.0,
+   "pass": true
+  },
+  {
+   "pair": "PER0",
+   "P_net": "PER0_P",
+   "N_net": "PER0_N",
+   "P_length_mm": 31.570711,
+   "N_length_mm": 31.570711,
+   "skew_mm": 0.0,
+   "pass": true
+  },
+  {
+   "pair": "PER1",
+   "P_net": "PER1_P",
+   "N_net": "PER1_N",
+   "P_length_mm": 32.170711,
+   "N_length_mm": 32.270711,
+   "skew_mm": 0.1,
+   "pass": true
+  },
+  {
+   "pair": "PER2",
+   "P_net": "PER2_P",
+   "N_net": "PER2_N",
+   "P_length_mm": 33.370711,
+   "N_length_mm": 33.370711,
+   "skew_mm": 0.0,
+   "pass": true
+  },
+  {
+   "pair": "PER3",
+   "P_net": "PER3_P",
+   "N_net": "PER3_N",
+   "P_length_mm": 33.370711,
+   "N_length_mm": 33.370711,
+   "skew_mm": 0.0,
+   "pass": true
+  },
+  {
+   "pair": "PER4",
+   "P_net": "PER4_P",
+   "N_net": "PER4_N",
+   "P_length_mm": 38.770711,
+   "N_length_mm": 38.770711,
+   "skew_mm": 0.0,
+   "pass": true
+  },
+  {
+   "pair": "PER5",
+   "P_net": "PER5_P",
+   "N_net": "PER5_N",
+   "P_length_mm": 40.670711,
+   "N_length_mm": 40.670711,
+   "skew_mm": 0.0,
+   "pass": true
+  },
+  {
+   "pair": "PER6",
+   "P_net": "PER6_P",
+   "N_net": "PER6_N",
+   "P_length_mm": 39.670711,
+   "N_length_mm": 39.670711,
+   "skew_mm": 0.0,
+   "pass": true
+  },
+  {
+   "pair": "PER7",
+   "P_net": "PER7_P",
+   "N_net": "PER7_N",
+   "P_length_mm": 46.970711,
+   "N_length_mm": 46.970711,
+   "skew_mm": 0.0,
+   "pass": true
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+  "board": {
+    "path": "rcore-project/out/06-construction/rectified-033/routed/engine-033/drc-033/board.kicad_pcb",
+    "sha256": "984656f7566484ffaf2c3d1816fcef1a46928a2d0b3d9a07f85a3dd2a554553c"
+  },
+  "counts": {
+    "footprints": 17,
+    "models": 11,
+    "nets": 81,
+    "tracks": 9259,
+    "vias": 1002,
+    "zones": 4
+  },
+  "deterministic": true,
+  "electrical_sha256": "9297a47b5034fab1cc7f526489ccaaa7b5d06a11ef9d586bb322d4a97ef60f8d",
+  "engine_run_id": "board-fingerprint-4c790c8d8f591780",
+  "fingerprint_sha256": "9297a47b5034fab1cc7f526489ccaaa7b5d06a11ef9d586bb322d4a97ef60f8d",
+  "mode": "electrical",
+  "models_sha256": "4e0c3c6cab163c55fc6b8da3d14d059a0eb5bd9816581baa851358c8f65cc236",
+  "module": "board_fingerprint",
+  "schema": "rcore-board-fingerprint/v1",
+  "search": false,
+  "track_segment_sha256": "a723e58e3cbf49bb0ac295c0afa383a47ae25dd5852406c2ccd2723a8ebe1244",
+  "version": "1",
+  "zones_verbose_sha256": "983f53c8d4421b761d1753ef46561f230ea18cc1901cd03091b8402e602f878a"
+}

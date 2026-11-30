@@ -1,0 +1,65 @@
+{
+ "schema": "m2ep-j-perst-clearance/v1",
+ "board": "rcore-project/out/06-construction/rectified-033/routed/engine-033/drc-033/board.kicad_pcb",
+ "board_sha256": "984656f7566484ffaf2c3d1816fcef1a46928a2d0b3d9a07f85a3dd2a554553c",
+ "measurement": "pcbnew pad bounding boxes, min axis-aligned rectangle gap",
+ "j_perst_pos_mm": [
+  71.795,
+  17.995
+ ],
+ "j_slimsas_pad_count": 80,
+ "j_perst_pad_count": 3,
+ "min_clearance_mm": 35.236870604524455,
+ "threshold_mm": 10.0,
+ "pass": true,
+ "nearest": {
+  "j_perst_pad_index": 0,
+  "j_slimsas_pad_index": 1,
+  "j_perst_bbox": [
+   70.945,
+   17.145,
+   72.645,
+   18.845
+  ],
+  "j_slimsas_bbox": [
+   35.05,
+   9.15,
+   36.35,
+   10.45
+  ]
+ },
+ "nearest_other_component_pad_gap_mm": {
+  "R6": 5.147334261537724,
+  "D1": 1.6200000000000045,
+  "TP1": 13.797211674827635,
+  "TP2": 15.99353150495537,
+  "TP3": 11.446180585680095
+ },
+ "silk_labels": [
+  {
+   "text": "1 PERST_BUF J30.32",
+   "pos_mm": [
+    69.595,
+    17.995
+   ],
+   "layer": "F.Silkscreen"
+  },
+  {
+   "text": "2 GND J30.20",
+   "pos_mm": [
+    69.595,
+    20.535
+   ],
+   "layer": "F.Silkscreen"
+  },
+  {
+   "text": "3 NC",
+   "pos_mm": [
+    69.595,
+    23.075
+   ],
+   "layer": "F.Silkscreen"
+  }
+ ],
+ "note": "clearance anchor = J_PERST pad bbox to J_SLIMSAS pad bbox; other component gaps are disclosure-only"
+}

@@ -1,0 +1,18 @@
+{
+ "schema": "m2ep-electrical-equivalence/v1",
+ "board_032": {
+  "path": "rcore-project/out/fab-032/source/m2ep_routed_ecn032_final.kicad_pcb",
+  "sha256": "1e6e99ceff547cddf5e19d31df70ef0cc56fde218aaeb1b9c85c3af9137b87d9"
+ },
+ "board_033": {
+  "path": "rcore-project/out/fab-033/source/m2ep_routed_ecn033_final.kicad_pcb",
+  "sha256": "984656f7566484ffaf2c3d1816fcef1a46928a2d0b3d9a07f85a3dd2a554553c"
+ },
+ "footprint_refs_equal": true,
+ "footprint_count": 17,
+ "pad_net_assignments_equal": true,
+ "pad_net_diffs": [],
+ "net_names_equal": true,
+ "net_count": 81,
+ "note": "electrical equivalence only: net names + per-footprint pad-net assignments; routing geometry is intentionally different after J_PERST move"
+}

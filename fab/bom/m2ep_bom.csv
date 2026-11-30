@@ -1,0 +1,18 @@
+ref,value,footprint,type,side,assemble,pads,x_mm,y_mm,note
+C1,100nF,C_0402_1005Metric,SMD,top,yes,2,77.19,5.46,
+D1,ESD_TVS_DNP,D_SOD-323,SMD,top,yes,2,75.615,17.175,
+H1,MountingHole_M3,MountingHole_3.2mm_M3,NPTH-mech,top,no,1,2.1,4.6,"M3 NPTH mounting hole; board feature, not a placed part"
+H2,MountingHole_M3,MountingHole_3.2mm_M3,NPTH-mech,top,no,1,91.6,4.6,"M3 NPTH mounting hole; board feature, not a placed part"
+J_PERST,Conn_01x03_keyed,PinHeader_1x03_P2.54mm_Vertical,TH,top,yes,3,71.795,20.535,
+J_SLIMSAS,U10A474250T SFF-8654 8i RA edge-mount (BUY-SAMPLE VERIFY),U10A474250T-SFF-8654-8i-RA (no lib-id; BUY-SAMPLE VERIFY),SMD+TH+NPTH,top,yes,80,24.75,8.3,SFF-8654 8i right-angle edge-mount engineering footprint; opening overhangs board edge ~0.55 mm; U10A474250T drawing and pad geometry must be verified on buy-sample
+J6,CEM_X16_EDGE,BUS_PCIexpress_x16,mech,top,no,164,47.5,30.9,CEM x16 gold fingers etched on the card; not a placed part
+R1,10k,R_0402_1005Metric,SMD,top,yes,2,70.43,5.47,
+R2,0R,R_0402_1005Metric,SMD,top,yes,2,82.43,8.47,
+R3,0R,R_0402_1005Metric,SMD,top,yes,2,84.69,8.47,
+R4,0R,R_0402_1005Metric,SMD,top,yes,2,72.69,5.47,
+R5,0R,R_0402_1005Metric,SMD,top,yes,2,74.95,5.47,
+R6,DNP,R_0402_1005Metric,SMD,top,yes,2,78.57,16.67,
+TP1,TP_REFCLK_P,TestPoint_Pad_D1.5mm,SMD,top,no,1,82.8,6.3,"bare copper test pad; probe point only, not a placed part"
+TP2,TP_REFCLK_N,TestPoint_Pad_D1.5mm,SMD,top,no,1,85.8,6.3,"bare copper test pad; probe point only, not a placed part"
+TP3,TP_CEM_PERST_N,TestPoint_Pad_D1.5mm,SMD,top,no,1,64.8,6.3,"bare copper test pad; probe point only, not a placed part"
+U1,SN74LVC1G17,SOT-23-5,SMD,top,yes,5,61.05,6.7,

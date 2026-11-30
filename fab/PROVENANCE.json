@@ -1,0 +1,61 @@
+{
+ "schema": "m2ep-fab-provenance/v1",
+ "card": "CARD-033 / ECN-20261130-05 / D7",
+ "date": "2026-11-30T16:45:00+08:00",
+ "status": "awaiting supervisor fab acceptance; NOT an order authorization",
+ "source_board": {
+  "path": "source/m2ep_routed_ecn033_final.kicad_pcb",
+  "sha256": "984656f7566484ffaf2c3d1816fcef1a46928a2d0b3d9a07f85a3dd2a554553c",
+  "upstream": "rcore-project/out/06-construction/rectified-033/routed/engine-033/drc-033/board.kicad_pcb",
+  "upstream_sha256": "984656f7566484ffaf2c3d1816fcef1a46928a2d0b3d9a07f85a3dd2a554553c"
+ },
+ "engine": {
+  "binary": "/home/fila/jqdDev_2025/ic_hw/rcore/target/release/rcore-cli",
+  "sha256": "16e058cecf5b1f600ccb51df5233ef247a6d948117377e1246dc0107e081a852",
+  "second_path": "/mnt/nvme/cargo-target/release/rcore-cli",
+  "second_path_sha256": "16e058cecf5b1f600ccb51df5233ef247a6d948117377e1246dc0107e081a852",
+  "head": "da2628e1f41b05f317818e4d8a7059cee3206816",
+  "commits": 0,
+  "run_ids": {
+   "layout_gen": "layout-gen-db8a138dd8b8a95d",
+   "layout_audit": "layout-audit-ed39c0370edfd99e",
+   "layout_quality_plan": "layout-quality-0575d1958b8159a7",
+   "diff_pairs": "diff-pairs-03c8b077a5a2b40f",
+   "capacity_6l": "capacity-plan-6d9dce3fdb9ee72d",
+   "capacity_4l": "capacity-plan-c4c84c725cde0724",
+   "plan_audit": "plan-audit-094f90a52f37b35e",
+   "construction_plan": "layout-construction-60f7d62463290873",
+   "construct": "layout-construct-f2f85696b1000e72",
+   "quality_routed": "layout-quality-da0cea3e629a9ff3",
+   "board_fingerprint": "board-fingerprint-4c790c8d8f591780",
+   "audit_pcb_07": "layout-audit-720902e971139fbd",
+   "board_review_07": "board-review-666900c45e9eba90"
+  }
+ },
+ "tools": {
+  "kicad_cli": "/mnt/sdb5/opt/kicad/AppDir/bin/kicad-cli 10.0.5",
+  "python": "/mnt/sdb5/opt/kicad/AppDir/bin/python3.11 3.11.2",
+  "model_root": "/tmp/modelroot031b (TE-2356320-1 -> datasheets/TE-2356320-1)"
+ },
+ "commands": {
+  "fab_export": "OUT_ROOT=$PWD/rcore-project/out/fab-033 rcore-project/out/fab-033/tools/export_fab.sh $PWD/rcore-project/out/fab-033/source/m2ep_routed_ecn033_final.kicad_pcb",
+  "render": "KICAD10_3DMODEL_DIR=/tmp/modelroot031b rcore-project/out/fab-033/render3d/make_render3d.sh $PWD/rcore-project/out/fab-033/source/m2ep_routed_ecn033_final.kicad_pcb",
+  "render_audit": "rcore-cli board render-audit --in render3d/view_top_facing.png --manifest render3d/render-audit-manifest.json --baseline ../fab-031/render3d/view_top_facing.png --out render3d/render-audit.json",
+  "fingerprint": "rcore-cli board fingerprint --in source/m2ep_routed_ecn033_final.kicad_pcb --out qa/board-fingerprint.json --mode electrical"
+ },
+ "selfcheck": {
+  "path": "fab_selfcheck.json",
+  "pass": true,
+  "layers": 13,
+  "drill_total": 1013,
+  "blind": 49,
+  "buried": 22,
+  "npth": 4
+ },
+ "render_audit": {
+  "path": "render3d/render-audit.json",
+  "verdict": "PASS",
+  "ratio_vs_baseline": 1.1524
+ },
+ "sha_check_external": "rcore-project/out/card033/evidence/fab-033-sha256sum-check.log"
+}
